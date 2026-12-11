@@ -108,12 +108,16 @@ All **20 integration tests** across **3 test suites** (`auth.test.js`, `events.t
 
 ## Screenshots
 
+
+
 | View | Preview |
 |---|---|
-| **Login & Registration** | ![Login](screenshots/01-login.png) |
-| **Upcoming Events & Filters** | ![Dashboard](screenshots/03-events-dashboard.png) |
-| **My Bookings & Cancellation** | ![Bookings](screenshots/06-my-bookings.png) |
-| **Admin Event & Seat Management** | ![Admin](screenshots/08-admin-create-event.png) |
+| **Login & Registration** | <img src="screenshots/01_Login_page.png" width="240" /> <img src="screenshots/02_Register_page1.png" width="240" /> <img src="screenshots/03_Register_page2.png" width="240" /> |
+| **Upcoming Events & Filters** | <img src="screenshots/04_Home_page.png" width="480" /> |
+| **My Bookings & Cancellation** | <img src="screenshots/07_Book_ticket2.png" width="350" /> <img src="screenshots/08_Cancellation.png" width="350" /> |
+| **Admin Event & Seat Management** | <img src="screenshots/05_New_event.png" width="480" /> |
+
+
 
 ---
 
