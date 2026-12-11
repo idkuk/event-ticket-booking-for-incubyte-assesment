@@ -4,8 +4,12 @@ const mongoose = require('mongoose');
 const app = require('../src/app');
 
 beforeAll(async () => {
-  await mongoose.connect(process.env.MONGO_URI_TEST);
+  await mongoose.connect(process.env.MONGO_URI_TEST, {
+    family: 4,
+    serverSelectionTimeoutMS: 5000
+  });
 });
+
 
 afterEach(async () => {
   const collections = mongoose.connection.collections;
